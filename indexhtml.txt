@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daman Games</title>
+<style>
+body {
+font-family: Arial, sans-serif;
+background-color: #f4f4f9;
+text-align: center;
+padding: 50px;
+}
+.container {
+background-color: white;
+padding: 30px;
+border-radius: 10px;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+display: inline-block;
+}
+h1 {
+color: #333;
+}
+.my-link {
+display: inline-block;
+margin-top: 20px;
+padding: 10px 20px;
+background-color: #007BFF;
+color: white;
+text-decoration: none;
+border-radius: 5px;
+font-weight: bold;
+}
+.my-link:hover {
+background-color: #0056b3;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+<h1>Wellcome in Daman Games</h1>
+<p>Click on this link for Singh up and get up to 30000 bonus:</p>
+
+<a href="https://www.google.com" target="_blank" class="my-link">https://damansuperstar2.com/#/register?invitationCode=582886851964
+</a>
+</div>
+
+</body>
+</html>
